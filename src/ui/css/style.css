@@ -1,0 +1,394 @@
+*, *::before, *::after{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    font-family: var(--text);
+}
+
+a:link{
+    color: var(--sec-bckgrd);
+    text-decoration: none;
+}
+
+a:hover{
+    color:var(--primary-color);
+}
+
+a:visited{
+    color: var(--sec-bckgrd);
+}
+
+:root{
+    --primary-font: 'Manrope', sans-serif;
+    --secondary-font: 'Abril Fatface', sans-serif;
+    --text: 'Inter', sans-serif;
+    --primary-color: #bcccd8;
+    --secondary-color: #3b0510;
+    --bckgrd: #e1dbd7;
+    --sec-bckgrd: #f4f4f1;
+    --font: #221516; 
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem 1rem;
+    position: absolute;
+    border-radius: 8px;
+    z-index: 10;
+
+}
+
+.menu-icon-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.menu-icon-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: #ffffff;
+}
+
+.nav-items {
+    display: flex;
+
+    
+    
+}
+
+.nav-items.active{
+    display:flex;
+    flex-direction: column;
+    min-height: 5vh;
+    min-width: 10vh;
+    color: #ffffff;
+    text-align:right;
+    align-items: end;
+}
+
+.nav-items.active .nav-item{
+    padding:1vh;
+}
+
+
+
+.hero {
+    height: 100vh;
+    min-height: 100vh;
+    background-image: url("../imgs/hero.webp");
+    background-position: center;
+    background-repeat: no-repeat; 
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+
+.hero-content {
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    font-family: var(--secondary-font);
+    color: var(--bckgrd);
+    font-size: clamp(4rem, 20vw, 20rem);
+    margin: 0;
+    line-height: 0.7;
+    overflow-y: hidden;
+
+}
+
+.sect-1{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    min-height: 100vh;
+    padding: 20vh 15vh;
+    background-color: var(--bckgrd);
+}
+
+.sect-1 .about, .sect-2 .contact {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;    
+
+}
+
+.sect-2 .contact {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.sect-1 h2, .sect-2 h2 {
+    width: 50%;
+    font-family: var(--secondary-font);
+    font-size: clamp(2rem, 6vw, 6rem);
+    color: var(--secondary-color);
+    padding-left:6vh;
+}
+
+.about p, .contact p{
+    display: flex;
+
+    padding-left: 6vh;
+}
+
+.contact p {
+    width: 50%;
+}
+
+.about-images {
+    display: grid;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+
+}
+
+.about-images #canvas-img {
+    height: auto;
+    width: 75%;
+    margin: 1vh;
+    aspect-ratio: 11/16;
+}
+
+#canvas-img.pic1 {
+    background-image: url("../imgs/impala.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    grid-area: 1 / 1 / 3 / 2;
+    display: flex;
+    flex-direction: row;
+    margin: 0 10vh;
+}
+
+#canvas-img.pic3 {
+    background-image: url("../imgs/snow-leopard.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    grid-area: 2 / 2 / 3 / 3;
+}
+
+#canvas-img.pic2{
+    background-image: url("../imgs/wolf.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    grid-area: 1 / 2 / 1 / 2;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    margin: 7vh 4vh;
+}
+
+
+.sect-2{
+    background-color: var(--bckgrd);
+    padding: 6vh 8vh 6vh 8vh;
+}
+
+
+input[type=text], select, input[type=email], input[type=tel]{
+    width: 100%;
+    padding: 12px;
+    resize:vertical;
+    box-sizing: border-box;
+    margin: 0.5vh 1vh;
+}
+
+.half, input[type=email].half, input[type=tel].half {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+textarea {
+  width: 98.1%; /*esto no puede ser así*/
+  margin: 0.5vh 1vh;
+  padding: 12px;
+}
+
+input[type=text]{
+    width: 50%;
+}
+
+.contact-form form button {
+    margin: 0.5vh 0.9vh;
+    padding: 12px;
+    border-radius: 6px;
+    color: #ffffff;
+    font-family: var(--text);
+    background: var(--secondary-color);
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+footer{
+    background: #221516;
+    padding: 6vh 8vh 1vh 8vh;
+}
+
+.first{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    color: var(--sec-bckgrd);
+}
+
+.first .contact-info{
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    padding: 2vh 1vh;
+}
+
+
+.contact-info p {
+  padding: 0.5em;
+}
+
+.tabs {
+  width: 50%;
+  display: flex;
+  justify-content: end;
+  padding: 0.5em;
+}
+
+.tabs .nav-item {
+  display: inline;
+  padding: 0.5em;
+}
+
+.last {
+  color: var(--sec-bckgrd);
+  display: flex;
+  flex-direction: row;
+  padding: 6vh 0 1vh 0;
+  justify-content: space-between;
+}
+
+.last .logo span {
+  font-family: var(--secondary-font);
+  font-size: 2rem;
+}
+
+.last {
+  align-items: center;
+}
+
+
+
+@media (max-width:767px){
+    
+    header {
+        height: 8vh !important;;
+        width: 65vh !important;;
+    }
+  #about{
+    flex-direction: column;
+    
+    display: flex;
+    width: 100%;
+  }
+    .about-images{
+        display: flex;
+        flex-direction: column;
+        padding: 10vh 0;
+       
+    }
+    
+    .about-images #canvas-img{
+        width:  100%;
+        height: auto;
+        padding: 0;
+    }
+  .sect-1 .about {
+    width: 100%;
+    padding: unset;
+    margin: unset;
+    
+  }
+  
+  .sect-1 {
+    padding: 13vh 10vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+  }
+  
+  .sect-1 .about h2{
+    width: 100%;
+    padding: 0;
+  }
+  
+  .sect-1 .about p {
+    padding: unset !important;
+    
+  }
+    .sect-2 .contact{
+        display: flex;
+        flex-direction: column;
+        padding: 0 !important;
+        
+        
+    }
+    
+    .sect-2 .contact h2{
+        width: 100%
+    }
+    
+    .sect-2 .contact p {
+        width: 100%;
+    }
+  
+}
+
+
+header {
+  right: 60vh;
+  position: fixed;
+  background: var(--secondary-color);
+  height: 9vh;
+  width: 75vh;
+  top: -0.5vh;
+  margin-left: auto;
+  margin-right: auto;
+  left: 0;
+  right: 0;
+  border-bottom: 1px solid white;
+  border-radius: 0 0 100px 100px;
+  overflow-y:hidden;
+}
+
+ul {
+  display: flex;
+}
+
+.nav-item {
+  padding: 2vh;
+  font-size: 2vh;
+}
