@@ -8,6 +8,11 @@ const email = document.querySelector('#usEmail');
 const phone = document.querySelector('#usPhone');
 const message = document.querySelector('#usMessage');
 const btnSend = document.querySelector('#btnSend');
+const btnClose = document.querySelector('#btnClose');
+const countdownNum = document.querySelector('#countdownNum');
+
+const redirect = 4;
+let countdownTimer;
 
 const toggle = document.querySelector('#menuToggle');
 const nav = document.querySelector('#navItems');
@@ -28,7 +33,7 @@ contactForm.addEventListener('submit', async e => {
     console.log(result);
     if(result.ok){
         console.log('Guardado: ', result.contact);
-        window.location.href = 'thank-u.html';
+        openModal();
     }else{
         console.error('Error al guardar: ', result.error);
     }
@@ -48,17 +53,24 @@ document.querySelectorAll('.nav-items').forEach((item) => {
 })
 
 
-
-
-
-/*function openModal(){
+function openModal(){
+    let remain = redirect;
+    countdownNum.textContent = remain;
     document.querySelector('#modal').classList.add('activo');
+    countdownTimer = setInterval(() => {
+        remain--;
+        if(remain > 0){
+            countdownNum.textContent = remain;
+        }else{
+            clearInterval(countdownTimer);
+            window.location.href = 'thank-u.html';
+        }
+    }, 1000);
 }
 
-btnOpen.addEventListener('click', openModal);
-
 function closeModal(){
+    clearInterval(countdownTimer);
     document.querySelector('#modal').classList.remove('activo');
 }
 
-btnClose.addEventListener('click', closeModal);*/
+btnClose.addEventListener('click', closeModal);
