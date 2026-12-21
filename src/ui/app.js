@@ -67,7 +67,6 @@ function openModal(){
         }
     }, 1000);
 }
-
 function closeModal(){
     clearInterval(countdownTimer);
     document.querySelector('#modal').classList.remove('activo');

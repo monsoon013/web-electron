@@ -1,19 +1,26 @@
 {
   "name": "Portfolio",
   "version": "1.0.0",
-  "description": "",
+  "description": "Portfolio de Mons00n",
+  "author": "Cael Corredera",
   "main": "src/index.js",
   "scripts": {
     "start": "electron .",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.28.1",
   "dependencies": {
     "dotenv": "^18.0.10",
-    "electron": "^45.8.2",
     "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "@electron-forge/cli": "^8.1.2",
+    "@electron-forge/maker-squirrel": "^8.1.2",
+    "@electron-forge/maker-zip": "^8.1.2",
+    "electron": "^45.8.2"
   }
 }

@@ -1,4 +1,4 @@
-require('dotenv').config();
+// require('dotenv').config(); Cambiado para que inicie en index.js por el forge.
 const mongoose = require('mongoose');
 
 async function connection(){
