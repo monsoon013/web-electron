@@ -5,6 +5,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mons00n - full stack web developer</title>
+    <link rel="stylesheet" href="./ui/css/globals.css">
     <link rel="stylesheet" href="./ui/css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
@@ -15,12 +16,12 @@
 </head>
 <body>
     <header>
-        <div class="menu-icon-toggle">
+        <div class="menu-icon-toggle" id="menuToggle">
             <span></span>
             <span></span>
-            <span> </span>
+            <span></span>
         </div>
-        <nav class="nav-items">
+        <nav class="nav-items" id="navItems">
             <ul>
                 <li class="nav-item">
                     <a class="nav-link" href="/">Hom3</a>
@@ -129,6 +130,6 @@
 
     </footer>
     
-    <script src="./ui/app.js"></script> <!--Especificar el tipo de archivo para que conecte-->
+    <script src="./ui/app.js"></script>
 </body>
 </html>

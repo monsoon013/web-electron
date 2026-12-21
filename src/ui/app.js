@@ -9,6 +9,9 @@ const phone = document.querySelector('#usPhone');
 const message = document.querySelector('#usMessage');
 const btnSend = document.querySelector('#btnSend');
 
+const toggle = document.querySelector('#menuToggle');
+const nav = document.querySelector('#navItems');
+
 
 
 contactForm.addEventListener('submit', async e => {
@@ -31,6 +34,20 @@ contactForm.addEventListener('submit', async e => {
     }
     contactForm.reset();
 });
+
+toggle.addEventListener('click', () => {
+    nav.classList.toggle('activo');
+    toggle.classList.toggle('open');
+})
+
+document.querySelectorAll('.nav-items').forEach((item) => {
+    item.addEventListener('click', () => {
+        nav.classList.remove('activo');
+        toggle.classList.remove('open');
+    })
+})
+
+
 
 
 
